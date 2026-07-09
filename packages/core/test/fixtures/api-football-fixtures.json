@@ -1,0 +1,36 @@
+{
+  "get": "fixtures",
+  "results": 1,
+  "response": [
+    {
+      "fixture": {
+        "id": 1200001,
+        "date": "2026-07-09T18:00:00+00:00",
+        "status": { "long": "Second Half", "short": "2H", "elapsed": 78 }
+      },
+      "league": { "id": 1, "name": "World Cup", "round": "Quarter-finals" },
+      "teams": {
+        "home": { "id": 25, "name": "Colombia" },
+        "away": { "id": 15, "name": "Switzerland" }
+      },
+      "goals": { "home": 1, "away": 0 },
+      "score": { "penalty": { "home": null, "away": null } },
+      "events": [
+        {
+          "time": { "elapsed": 54 },
+          "team": { "id": 25, "name": "Colombia" },
+          "player": { "id": 1, "name": "Luis Diaz" },
+          "type": "Goal",
+          "detail": "Normal Goal"
+        },
+        {
+          "time": { "elapsed": 44 },
+          "team": { "id": 15, "name": "Switzerland" },
+          "player": { "id": 2, "name": "Granit Xhaka" },
+          "type": "Card",
+          "detail": "Yellow Card"
+        }
+      ]
+    }
+  ]
+}

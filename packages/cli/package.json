@@ -1,0 +1,44 @@
+{
+  "name": "footy",
+  "version": "0.1.0",
+  "description": "Live football scores, fixtures, and league tables in your terminal. Zero-install via npx, zero-config, no API key required.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "football",
+    "soccer",
+    "scores",
+    "cli",
+    "terminal",
+    "world-cup",
+    "premier-league",
+    "livescore"
+  ],
+  "bin": {
+    "footy": "bin/footy.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "bin"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node bin/footy.mjs"
+  },
+  "dependencies": {
+    "@footy/core": "workspace:*",
+    "ansi-escapes": "^7.0.0",
+    "commander": "^13.0.0",
+    "picocolors": "^1.1.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

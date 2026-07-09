@@ -1,0 +1,123 @@
+{
+  "leagues": [
+    { "id": "1", "slug": "fifa.world", "name": "FIFA World Cup", "abbreviation": "FIFA WC" }
+  ],
+  "events": [
+    {
+      "id": "700001",
+      "date": "2026-07-09T18:00Z",
+      "name": "Switzerland at Colombia",
+      "shortName": "SUI vs COL",
+      "competitions": [
+        {
+          "id": "700001",
+          "date": "2026-07-09T18:00Z",
+          "notes": [{ "type": "event", "headline": "Quarter-final" }],
+          "status": {
+            "clock": 4680,
+            "displayClock": "78'",
+            "type": { "state": "in", "completed": false, "name": "STATUS_IN_PROGRESS", "detail": "78'" }
+          },
+          "competitors": [
+            {
+              "id": "1",
+              "homeAway": "home",
+              "score": "0",
+              "team": { "id": "202", "displayName": "Colombia", "shortDisplayName": "Colombia", "abbreviation": "COL" }
+            },
+            {
+              "id": "2",
+              "homeAway": "away",
+              "score": "0",
+              "team": { "id": "203", "displayName": "Switzerland", "shortDisplayName": "Switzerland", "abbreviation": "SUI" }
+            }
+          ],
+          "details": [
+            {
+              "type": { "id": "70", "text": "Yellow Card" },
+              "clock": { "displayValue": "44'" },
+              "team": { "id": "203" },
+              "athletesInvolved": [{ "displayName": "Granit Xhaka" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "700002",
+      "date": "2026-07-09T14:00Z",
+      "name": "Argentina at France",
+      "shortName": "ARG vs FRA",
+      "competitions": [
+        {
+          "id": "700002",
+          "date": "2026-07-09T14:00Z",
+          "notes": [{ "type": "event", "headline": "Quarter-final" }],
+          "status": {
+            "type": { "state": "post", "completed": true, "name": "STATUS_FULL_TIME", "detail": "FT (Pens)" }
+          },
+          "competitors": [
+            {
+              "id": "3",
+              "homeAway": "home",
+              "score": "1",
+              "shootoutScore": "4",
+              "team": { "id": "204", "displayName": "Argentina", "shortDisplayName": "Argentina", "abbreviation": "ARG" }
+            },
+            {
+              "id": "4",
+              "homeAway": "away",
+              "score": "1",
+              "shootoutScore": "2",
+              "team": { "id": "205", "displayName": "France", "shortDisplayName": "France", "abbreviation": "FRA" }
+            }
+          ],
+          "details": [
+            {
+              "scoringPlay": true,
+              "type": { "id": "137", "text": "Goal" },
+              "clock": { "displayValue": "23'" },
+              "team": { "id": "204" },
+              "athletesInvolved": [{ "displayName": "Lionel Messi" }]
+            },
+            {
+              "scoringPlay": true,
+              "type": { "id": "138", "text": "Penalty - Scored" },
+              "clock": { "displayValue": "67'" },
+              "team": { "id": "205" },
+              "athletesInvolved": [{ "displayName": "Kylian Mbappe" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "700003",
+      "date": "2026-07-10T18:00Z",
+      "name": "Spain at Portugal",
+      "shortName": "ESP vs POR",
+      "competitions": [
+        {
+          "id": "700003",
+          "date": "2026-07-10T18:00Z",
+          "notes": [{ "type": "event", "headline": "Semi-final" }],
+          "status": {
+            "type": { "state": "pre", "completed": false, "name": "STATUS_SCHEDULED", "detail": "Fri, July 10th" }
+          },
+          "competitors": [
+            {
+              "id": "5",
+              "homeAway": "home",
+              "team": { "id": "206", "displayName": "Portugal", "shortDisplayName": "Portugal", "abbreviation": "POR" }
+            },
+            {
+              "id": "6",
+              "homeAway": "away",
+              "team": { "id": "207", "displayName": "Spain", "shortDisplayName": "Spain", "abbreviation": "ESP" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

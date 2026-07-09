@@ -10,7 +10,11 @@ import { followCommand, unfollowCommand } from "./commands/follow.js";
 import { leaguesCommand } from "./commands/leagues.js";
 import { configShowCommand, configSetCommand } from "./commands/config.js";
 
-const VERSION = "0.1.0";
+// Replaced at build time by tsup's `define` with the package.json version.
+// The `typeof` guard keeps this safe under vitest, which imports the source
+// without that substitution.
+declare const __FOOTY_VERSION__: string;
+const VERSION = typeof __FOOTY_VERSION__ !== "undefined" ? __FOOTY_VERSION__ : "0.0.0-dev";
 
 /**
  * Build the commander program. Global flags (--json, --no-color, --adapter,

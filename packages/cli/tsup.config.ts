@@ -1,4 +1,9 @@
 import { defineConfig } from "tsup";
+import { readFileSync } from "node:fs";
+
+const pkg = JSON.parse(readFileSync(new URL("./package.json", import.meta.url), "utf8")) as {
+  version: string;
+};
 
 /**
  * Bundle only the private `@footy/core` workspace package into the CLI, so the
@@ -18,4 +23,9 @@ export default defineConfig({
   splitting: false,
   treeshake: true,
   noExternal: [/@footy\/core/],
+  // Inject the published version so `footy --version` always tracks package.json
+  // (Changesets bumps package.json; the CLI reads it from here, never hardcoded).
+  define: {
+    __FOOTY_VERSION__: JSON.stringify(pkg.version),
+  },
 });

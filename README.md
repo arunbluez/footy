@@ -4,15 +4,15 @@
 Zero-install via `npx`, zero-config, no API key required.
 
 ```bash
-npx footy
+npx @arunbluez/footy
 ```
 
 That's it. No signup, no key, no `brew tap`. You get today's matches in under two
 seconds, powered by ESPN's public API. Add your own API-Football key later to
 unlock live scorers, cards and lineups.
 
-> **Status:** early days (v0.1). The package name is still being finalised — see
-> [Naming](#naming). Everything below already works against real data.
+> **Status:** early days (v0.1). Published as [`@arunbluez/footy`](https://www.npmjs.com/package/@arunbluez/footy);
+> the command it installs is just `footy`. Everything below works against real data.
 
 ---
 
@@ -20,23 +20,24 @@ unlock live scorers, cards and lineups.
 
 ```bash
 # Today's matches (live first, then today's fixtures)
-npx footy
+npx @arunbluez/footy
 
 # Only what's in play, as a live auto-refreshing panel (the fun one)
-npx footy live --watch
+npx @arunbluez/footy live --watch
 
 # Fixtures & results for a league
-npx footy matches epl --next 7
+npx @arunbluez/footy matches epl --next 7
 
 # A league table
-npx footy table laliga
+npx @arunbluez/footy table laliga
 ```
 
 Install it globally so you can just type `footy`:
 
 ```bash
-npm install -g footy
+npm install -g @arunbluez/footy
 footy
+footy live --watch
 ```
 
 ## Commands
@@ -133,9 +134,10 @@ pnpm footy       # run the CLI from source
 
 ## Naming
 
-`footy` on npm is currently taken by an abandoned CLI. The final published name
-is tracked in the code as a single `PKG_NAME` constant so the rename is a
-one-liner. Until then, the working name is `footy`.
+The unscoped `footy` name on npm is taken by an abandoned CLI, so this ships as
+the scoped **`@arunbluez/footy`** — but the binary it installs is just `footy`
+(the scope only affects the install command). The command name is tracked in the
+code as a single `PKG_NAME` constant.
 
 ## License
 

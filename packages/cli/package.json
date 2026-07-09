@@ -1,9 +1,18 @@
 {
-  "name": "footy",
+  "name": "@arunbluez/footy",
   "version": "0.1.0",
   "description": "Live football scores, fixtures, and league tables in your terminal. Zero-install via npx, zero-config, no API key required.",
   "type": "module",
   "license": "MIT",
+  "homepage": "https://github.com/arunbluez/footy#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arunbluez/footy.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/arunbluez/footy/issues"
+  },
   "keywords": [
     "football",
     "soccer",
@@ -17,26 +26,26 @@
   "bin": {
     "footy": "bin/footy.mjs"
   },
-  "exports": {
-    ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
-    }
-  },
   "files": [
     "dist",
     "bin"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "tsup",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "start": "node bin/footy.mjs"
   },
   "dependencies": {
-    "@footy/core": "workspace:*",
     "ansi-escapes": "^7.0.0",
     "commander": "^13.0.0",
-    "picocolors": "^1.1.1"
+    "picocolors": "^1.1.1",
+    "smol-toml": "^1.3.1"
+  },
+  "devDependencies": {
+    "@footy/core": "workspace:*"
   },
   "engines": {
     "node": ">=20"
